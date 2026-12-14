@@ -1,0 +1,43 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{% block title %}Книжный каталог{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'app/css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'app:book_list' %}">
+                Книжный каталог
+            </a>
+            {% if perms.app.add_book %}
+            <a class="btn btn-outline-light" href="{% url 'app:book_create' %}">
+                Добавить книгу
+            </a>
+            {% endif %}
+            {% if user.is_authenticated %}
+                <span>{{ user.username }}</span>
+                {% if user.is_staff %}<a href="{% url 'admin:index' %}">Админка</a>{% endif %}
+                <form method="post" action="{% url 'accounts:logout' %}" class="logout-form">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-outline-light">Выйти</button>
+                </form>
+            {% else %}
+                <a href="{% url 'accounts:login' %}">Войти</a>
+                <a href="{% url 'accounts:register' %}">Регистрация</a>
+            {% endif %}
+        </div>
+    </nav>
+
+    <main class="container pb-5">
+        {% for message in messages %}
+            <p role="status" class="message">{{ message }}</p>
+        {% endfor %}
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

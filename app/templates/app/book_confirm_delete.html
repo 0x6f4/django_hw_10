@@ -1,0 +1,21 @@
+{% extends "app/base.html" %}
+
+{% block title %}Удалить книгу{% endblock %}
+
+{% block content %}
+<section class="detail-panel">
+<h1>Удаление книги</h1>
+<p>Удалить книгу «{{ book.title }}»?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Да, удалить</button>
+    <a
+        href="{% url 'app:book_detail' book.pk %}"
+        class="btn btn-outline-secondary"
+    >
+        Отмена
+    </a>
+</form>
+</section>
+{% endblock %}

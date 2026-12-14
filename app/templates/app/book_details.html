@@ -1,0 +1,31 @@
+{% extends "app/base.html" %}
+
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block content %}
+<section class="detail-panel">
+<h1>{{ book.title }}</h1>
+
+<p class="text-muted">Автор: {{ book.author }}</p>
+<p>Категория: {{ book.category.name }}</p>
+<div>{{ book.description|linebreaks }}</div>
+<p>Цена: {{ book.price|floatformat:2 }}</p>
+<p>Остаток: {{ book.stock }}</p>
+
+<div class="d-flex flex-wrap gap-2">
+    {% if perms.app.change_book %}
+    <a href="{% url 'app:book_update' book.pk %}" class="btn btn-primary">
+        Редактировать
+    </a>
+    {% endif %}
+    {% if perms.app.delete_book %}
+    <a href="{% url 'app:book_delete' book.pk %}" class="btn btn-danger">
+        Удалить
+    </a>
+    {% endif %}
+    <a href="{% url 'app:book_list' %}" class="btn btn-outline-secondary">
+        К списку
+    </a>
+</div>
+</section>
+{% endblock %}

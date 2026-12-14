@@ -1,0 +1,13 @@
+{% extends 'app/base.html' %}
+{% block title %}Регистрация{% endblock %}
+{% block content %}
+<section class="auth-page">
+<h1>Регистрация</h1>
+<form method="post" class="book-form">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Создать аккаунт</button>
+</form>
+<p>Есть аккаунт? <a href="{% url 'accounts:login' %}">Войти</a></p>
+</section>
+{% endblock %}
