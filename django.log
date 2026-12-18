@@ -1,0 +1,607 @@
+2026-12-14 17:28:24,336 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/register/
+2026-12-14 17:28:24,336 WARNING project.requests: request_id=d4b74cc430af40fead9f72d4e096dbb9 method=POST path=/accounts/register/ status=403 user_id=- duration_ms=4.88
+2026-12-14 17:28:24,337 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/login/
+2026-12-14 17:28:24,337 WARNING project.requests: request_id=ca90e195127d42e996176a18de72072c method=POST path=/accounts/login/ status=403 user_id=- duration_ms=0.47
+2026-12-14 17:28:24,338 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/logout/
+2026-12-14 17:28:24,338 WARNING project.requests: request_id=c0b1d1d7e12148c59da45198a0d2e427 method=POST path=/accounts/logout/ status=403 user_id=- duration_ms=0.42
+2026-12-14 17:28:24,348 INFO project.requests: request_id=d20a59d07f6742b19a2805d0c4840d64 method=POST path=/accounts/register/ status=200 user_id=- duration_ms=10.00
+2026-12-14 17:28:24,351 INFO project.requests: request_id=c87be93b904343389e52b9d361f7ee42 method=POST path=/accounts/register/ status=200 user_id=- duration_ms=2.02
+2026-12-14 17:28:24,587 INFO project.requests: request_id=306c219c470c490cad3dbd9e88cd3aaa method=POST path=/accounts/login/ status=200 user_id=- duration_ms=118.47
+2026-12-14 17:28:24,709 INFO project.requests: request_id=2f5548fac0ea4f02bad56a09d1c77449 method=POST path=/accounts/login/ status=302 user_id=1 duration_ms=120.06
+2026-12-14 17:28:24,713 INFO project.requests: request_id=4ddec9f3a45045199bb0ea12f1347663 method=GET path=/books/ status=200 user_id=1 duration_ms=3.56
+2026-12-14 17:28:24,714 WARNING django.request: Method Not Allowed (GET): /accounts/logout/
+2026-12-14 17:28:24,714 WARNING project.requests: request_id=2f35995ac66145eba95997f3900b391e method=GET path=/accounts/logout/ status=405 user_id=1 duration_ms=0.33
+2026-12-14 17:28:24,715 INFO project.requests: request_id=8724396b78924f54b649675e68948568 method=POST path=/accounts/logout/ status=302 user_id=- duration_ms=0.62
+2026-12-14 17:28:24,716 INFO project.requests: request_id=0f3ef7f4271d4c1b9ebbed2e49346d4c method=GET path=/books/ status=200 user_id=- duration_ms=0.59
+2026-12-14 17:28:24,954 INFO project.requests: request_id=d6f978ab3eda412caae83642eaa7a60b method=POST path=/accounts/login/ status=302 user_id=1 duration_ms=118.85
+2026-12-14 17:28:24,956 INFO project.requests: request_id=501a0071a9a34ef782722fcc7e2d989e method=GET path=/books/ status=200 user_id=1 duration_ms=1.36
+2026-12-14 17:28:25,076 INFO project.requests: request_id=30883294e5914f32b0c1d97ff3d4f464 method=POST path=/accounts/login/ status=200 user_id=- duration_ms=118.55
+2026-12-14 17:28:25,208 INFO accounts.views: User registered user_id=1
+2026-12-14 17:28:25,208 INFO project.requests: request_id=262f2fad285b4ce9b6c09936744df69f method=POST path=/accounts/register/ status=302 user_id=1 duration_ms=131.41
+2026-12-14 17:28:25,210 INFO project.requests: request_id=2e0b4505ab8d46f5bda453580587b257 method=GET path=/books/ status=200 user_id=1 duration_ms=1.40
+2026-12-14 17:28:25,339 INFO project.requests: request_id=6ff04d87fcee4742b546391b1f012d44 method=GET path=/books/create/ status=200 user_id=2 duration_ms=3.14
+2026-12-14 17:28:25,342 INFO project.requests: request_id=7377e49ce8504c2c8c271ce382532b84 method=GET path=/books/1/edit/ status=200 user_id=2 duration_ms=1.86
+2026-12-14 17:28:25,343 INFO project.requests: request_id=29666029bc814b178fd8275156072bfc method=GET path=/books/1/delete/ status=200 user_id=2 duration_ms=1.22
+2026-12-14 17:28:25,345 INFO project.requests: request_id=727b10df3e6d44c4b0c51d94372cfb2a method=POST path=/books/create/ status=302 user_id=2 duration_ms=1.66
+2026-12-14 17:28:25,348 INFO project.requests: request_id=88b142d9446044f9adbe9103bca49fe4 method=GET path=/books/ status=200 user_id=2 duration_ms=2.42
+2026-12-14 17:28:25,350 INFO project.requests: request_id=f69671da03b64676aa8c202b54b1f3bd method=POST path=/books/2/edit/ status=302 user_id=2 duration_ms=1.41
+2026-12-14 17:28:25,351 INFO project.requests: request_id=1edab3e4c4b1483aa95e9912ae6c2c85 method=GET path=/books/ status=200 user_id=2 duration_ms=1.18
+2026-12-14 17:28:25,353 INFO project.requests: request_id=21e1e9c1b20e47338135edacc3811402 method=GET path=/books/2/delete/ status=200 user_id=2 duration_ms=0.86
+2026-12-14 17:28:25,354 INFO project.requests: request_id=7ba97c4d91c7406a9425ae057606744e method=POST path=/books/2/delete/ status=302 user_id=2 duration_ms=0.82
+2026-12-14 17:28:25,355 INFO project.requests: request_id=ca6b54677e7c4abcba07685501ec9feb method=GET path=/books/ status=200 user_id=2 duration_ms=1.10
+2026-12-14 17:28:25,359 INFO project.requests: request_id=f65c5b9a77ae47b8b30765728d521bb8 method=GET path=/books/create/ status=200 user_id=1 duration_ms=1.50
+2026-12-14 17:28:25,360 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,362 WARNING project.requests: request_id=2271cf4a4bdf430ea4ce88a22d2fe205 method=POST path=/books/1/delete/ status=403 user_id=1 duration_ms=2.63
+2026-12-14 17:28:25,364 WARNING django.request: Not Found: /missing/
+2026-12-14 17:28:25,365 INFO project.requests: request_id=48d807bed666431585f46f1e5f3d0a8c method=GET path=/books/ status=200 user_id=- duration_ms=0.50
+2026-12-14 17:28:25,367 INFO project.requests: request_id=d4f0e4400ba14e1f8e75275f2109564a method=GET path=/books/1/ status=200 user_id=- duration_ms=0.75
+2026-12-14 17:28:25,367 INFO project.requests: request_id=dffbb0d772f04c8ca9150ff0d146b418 method=GET path=/books/create/ status=302 user_id=- duration_ms=0.09
+2026-12-14 17:28:25,368 INFO project.requests: request_id=1a0af123b34b460b9c74c1e537d92d78 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.67
+2026-12-14 17:28:25,368 INFO project.requests: request_id=70b127e678204c35a3f4ffa4579aa08d method=POST path=/books/create/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:28:25,369 INFO project.requests: request_id=1cabdc17da634a5893c267a0f03b51bb method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.81
+2026-12-14 17:28:25,370 INFO project.requests: request_id=438fb32424bd4c1ebe5f22d76e9caff8 method=GET path=/books/1/edit/ status=302 user_id=- duration_ms=0.08
+2026-12-14 17:28:25,371 INFO project.requests: request_id=80db4d397af34834aee5c37a01722027 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.56
+2026-12-14 17:28:25,371 INFO project.requests: request_id=016b9a4d471c46eca89ab5cef6d46719 method=POST path=/books/1/edit/ status=302 user_id=- duration_ms=0.06
+2026-12-14 17:28:25,372 INFO project.requests: request_id=139a829da54b4784a63b1fc347f02042 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.55
+2026-12-14 17:28:25,372 INFO project.requests: request_id=e44c9f2b15714ce597d2d547a646a195 method=GET path=/books/1/delete/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:28:25,373 INFO project.requests: request_id=5980f02e11284661a65a749f349d17e0 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.54
+2026-12-14 17:28:25,373 INFO project.requests: request_id=5dc8280846ca403f95d687986aa6c82d method=POST path=/books/1/delete/ status=302 user_id=- duration_ms=0.06
+2026-12-14 17:28:25,374 INFO project.requests: request_id=c7249d55b10d4191bfecc1592179dcd6 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.55
+2026-12-14 17:28:25,377 WARNING django.request: Forbidden (Permission denied): /books/create/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,378 WARNING project.requests: request_id=2297df6c41d94227a9bbe921477f8bfd method=GET path=/books/create/ status=403 user_id=1 duration_ms=1.86
+2026-12-14 17:28:25,379 WARNING django.request: Forbidden (Permission denied): /books/create/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,379 WARNING project.requests: request_id=df46c6c1b6734fd0ab0dbb1e14d3868a method=POST path=/books/create/ status=403 user_id=1 duration_ms=1.38
+2026-12-14 17:28:25,380 WARNING django.request: Forbidden (Permission denied): /books/1/edit/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,381 WARNING project.requests: request_id=fc4a54d8517747cba627646439a44c5a method=GET path=/books/1/edit/ status=403 user_id=1 duration_ms=1.28
+2026-12-14 17:28:25,382 WARNING django.request: Forbidden (Permission denied): /books/1/edit/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,382 WARNING project.requests: request_id=79cc88558b414d00b67345cfb03b6264 method=POST path=/books/1/edit/ status=403 user_id=1 duration_ms=1.26
+2026-12-14 17:28:25,383 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,384 WARNING project.requests: request_id=49f60a376b894254b44b23d9788c30ff method=GET path=/books/1/delete/ status=403 user_id=1 duration_ms=1.21
+2026-12-14 17:28:25,385 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:28:25,385 WARNING project.requests: request_id=1caf2c962afa465e957e802a77754d25 method=POST path=/books/1/delete/ status=403 user_id=1 duration_ms=1.21
+2026-12-14 17:28:26,052 INFO project.requests: request_id=87791065e5c7438c850a37fed969f42d method=GET path=/books/ status=200 user_id=- duration_ms=29.47
+2026-12-14 17:28:45,642 INFO project.requests: request_id=6469b1ef37d24aaaa1f8042a97f1bd4b method=GET path=/admin/accounts/user/ status=200 user_id=1 duration_ms=39.32
+2026-12-14 17:28:45,670 ERROR django.request: Internal Server Error: /admin/accounts/user/add/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 896, in get_form
+    return modelform_factory(self.model, **defaults)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/forms/models.py", line 675, in modelform_factory
+    return type(form)(class_name, (form,), form_class_attrs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/forms/models.py", line 336, in __new__
+    raise FieldError(message)
+django.core.exceptions.FieldError: Unknown field(s) (usable_password) specified for User
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 776, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 191, in _view_wrapper
+    result = _process_exception(request, e)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 189, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/decorators/cache.py", line 79, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/sites.py", line 248, in inner
+    return view(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 47, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/decorators/debug.py", line 142, in sensitive_post_parameters_wrapper
+    return view(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 191, in _view_wrapper
+    result = _process_exception(request, e)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 189, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/admin.py", line 116, in add_view
+    return self._add_view(request, form_url, extra_context)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/admin.py", line 147, in _add_view
+    return super().add_view(request, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 2249, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 47, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 191, in _view_wrapper
+    result = _process_exception(request, e)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/utils/decorators.py", line 189, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 2063, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 2116, in _changeform_view
+    ModelForm = self.get_form(
+        request, obj, change=not add, fields=flatten_fieldsets(fieldsets)
+    )
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/admin.py", line 95, in get_form
+    return super().get_form(request, obj, **defaults)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/admin/options.py", line 898, in get_form
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Unknown field(s) (usable_password) specified for User. Check fields/fieldsets/exclude attributes of class CustomUserAdmin.
+2026-12-14 17:28:45,678 ERROR project.requests: request_id=c57ac2c1ff734117b4097a9d12efcdc1 method=GET path=/admin/accounts/user/add/ status=500 user_id=1 duration_ms=24.62
+2026-12-14 17:30:03,059 INFO project.requests: request_id=2c65c388e273442d915c919f54a1625a method=GET path=/admin/accounts/user/add/ status=200 user_id=1 duration_ms=20.30
+2026-12-14 17:30:03,179 INFO project.requests: request_id=cb53f94147f9431e97c8ad444229aa58 method=POST path=/admin/accounts/user/add/ status=302 user_id=1 duration_ms=119.27
+2026-12-14 17:30:03,308 INFO project.requests: request_id=8a699648daf34c59ace200414555e4c7 method=GET path=/admin/accounts/user/2/change/ status=200 user_id=1 duration_ms=10.94
+2026-12-14 17:30:03,309 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/register/
+2026-12-14 17:30:03,309 WARNING project.requests: request_id=55e364e101c24a70a7c59b4758065e48 method=POST path=/accounts/register/ status=403 user_id=- duration_ms=0.90
+2026-12-14 17:30:03,310 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/login/
+2026-12-14 17:30:03,310 WARNING project.requests: request_id=28e2680fdac7448b91356b4c9f2839bb method=POST path=/accounts/login/ status=403 user_id=- duration_ms=0.54
+2026-12-14 17:30:03,311 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /accounts/logout/
+2026-12-14 17:30:03,311 WARNING project.requests: request_id=2aa56dd22abe4b22adbcf8504136d049 method=POST path=/accounts/logout/ status=403 user_id=- duration_ms=0.44
+2026-12-14 17:30:03,315 INFO project.requests: request_id=4d67c19ae6144b108099be96ee1838d4 method=POST path=/accounts/register/ status=200 user_id=- duration_ms=3.19
+2026-12-14 17:30:03,317 INFO project.requests: request_id=47907b3849b541849ea2aa9ab4eaba08 method=POST path=/accounts/register/ status=200 user_id=- duration_ms=1.75
+2026-12-14 17:30:03,559 INFO project.requests: request_id=9bed1baabf9c44f49e5358f8ea2f3334 method=POST path=/accounts/login/ status=200 user_id=- duration_ms=123.48
+2026-12-14 17:30:03,679 INFO project.requests: request_id=76016b3fb2af463eb17a068310ce779c method=POST path=/accounts/login/ status=302 user_id=1 duration_ms=119.21
+2026-12-14 17:30:03,683 INFO project.requests: request_id=ffae80d3e1084868b2b2fa98bf0b7c44 method=GET path=/books/ status=200 user_id=1 duration_ms=2.78
+2026-12-14 17:30:03,683 WARNING django.request: Method Not Allowed (GET): /accounts/logout/
+2026-12-14 17:30:03,684 WARNING project.requests: request_id=5631df61b3b243e7ab54d001bbac0d50 method=GET path=/accounts/logout/ status=405 user_id=1 duration_ms=0.31
+2026-12-14 17:30:03,685 INFO project.requests: request_id=ea87c6a859bd43c89d9ca93ad7d605f7 method=POST path=/accounts/logout/ status=302 user_id=- duration_ms=0.54
+2026-12-14 17:30:03,686 INFO project.requests: request_id=7cf5ec81d30b4388a4083c34ac50da14 method=GET path=/books/ status=200 user_id=- duration_ms=0.51
+2026-12-14 17:30:03,921 INFO project.requests: request_id=31c035158043436e82733ef5826e701b method=POST path=/accounts/login/ status=302 user_id=1 duration_ms=117.90
+2026-12-14 17:30:03,923 INFO project.requests: request_id=bdc19df966e14eafb8cd8d04e083d3c9 method=GET path=/books/ status=200 user_id=1 duration_ms=1.39
+2026-12-14 17:30:04,045 INFO project.requests: request_id=8722ebcdab53451d8c96bd1b19369d52 method=POST path=/accounts/login/ status=200 user_id=- duration_ms=120.66
+2026-12-14 17:30:04,177 INFO accounts.views: User registered user_id=1
+2026-12-14 17:30:04,178 INFO project.requests: request_id=ef1cd76fbe714b9fabb10f6a1f382b72 method=POST path=/accounts/register/ status=302 user_id=1 duration_ms=132.03
+2026-12-14 17:30:04,179 INFO project.requests: request_id=fdd3d92fed974293b3877e3040c1f014 method=GET path=/books/ status=200 user_id=1 duration_ms=1.31
+2026-12-14 17:30:04,307 INFO project.requests: request_id=144eeb5e38e04456a23f0590ffb454a1 method=GET path=/books/create/ status=200 user_id=2 duration_ms=2.32
+2026-12-14 17:30:04,309 INFO project.requests: request_id=b2f90c90de9e4092999f3b55fc89ef9c method=GET path=/books/1/edit/ status=200 user_id=2 duration_ms=1.91
+2026-12-14 17:30:04,311 INFO project.requests: request_id=4334cb1940a5408e823e64c3b0b4cb5b method=GET path=/books/1/delete/ status=200 user_id=2 duration_ms=1.53
+2026-12-14 17:30:04,313 INFO project.requests: request_id=7b714e8a2de0407aa9da894ddb4ff4ee method=POST path=/books/create/ status=302 user_id=2 duration_ms=1.30
+2026-12-14 17:30:04,314 INFO project.requests: request_id=0827c3e19baf48778496af09022d6bc0 method=GET path=/books/ status=200 user_id=2 duration_ms=1.26
+2026-12-14 17:30:04,316 INFO project.requests: request_id=9a4b815e450043d1ad3184b550449f48 method=POST path=/books/2/edit/ status=302 user_id=2 duration_ms=1.28
+2026-12-14 17:30:04,317 INFO project.requests: request_id=ceaa20281bc04675bd1f9eabaa25ae37 method=GET path=/books/ status=200 user_id=2 duration_ms=1.16
+2026-12-14 17:30:04,319 INFO project.requests: request_id=c3c356164540494baf168f5555fa6d34 method=GET path=/books/2/delete/ status=200 user_id=2 duration_ms=0.82
+2026-12-14 17:30:04,320 INFO project.requests: request_id=219e5d9986ea42b4bb927e568b83da0a method=POST path=/books/2/delete/ status=302 user_id=2 duration_ms=0.81
+2026-12-14 17:30:04,321 INFO project.requests: request_id=cc8622031cf045d8bb4bf60a84faafaa method=GET path=/books/ status=200 user_id=2 duration_ms=1.09
+2026-12-14 17:30:04,325 INFO project.requests: request_id=d1da8ddb7d894aeb8e84a91a3572e43c method=GET path=/books/create/ status=200 user_id=1 duration_ms=1.48
+2026-12-14 17:30:04,327 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,334 WARNING project.requests: request_id=9fe77025e90745518a79873abcfa217f method=POST path=/books/1/delete/ status=403 user_id=1 duration_ms=8.68
+2026-12-14 17:30:04,335 WARNING django.request: Not Found: /missing/
+2026-12-14 17:30:04,337 INFO project.requests: request_id=ffb2512066c54f6daee3301c37b282a3 method=GET path=/books/ status=200 user_id=- duration_ms=0.50
+2026-12-14 17:30:04,338 INFO project.requests: request_id=29208c3db0c747fbab00911422261e12 method=GET path=/books/1/ status=200 user_id=- duration_ms=0.75
+2026-12-14 17:30:04,339 INFO project.requests: request_id=9726807ae6f449fc935f9e2d8690d273 method=GET path=/books/create/ status=302 user_id=- duration_ms=0.09
+2026-12-14 17:30:04,340 INFO project.requests: request_id=70f15213cfde421aa58a5d49d99dd885 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.65
+2026-12-14 17:30:04,340 INFO project.requests: request_id=601d3830131d44048848bcf6c5eb2957 method=POST path=/books/create/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:30:04,341 INFO project.requests: request_id=3e2a9f79e0904803a6a169f042b6eb2f method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.81
+2026-12-14 17:30:04,342 INFO project.requests: request_id=ab464a22115645b7a75a194bf891120b method=GET path=/books/1/edit/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:30:04,342 INFO project.requests: request_id=fa9a9d92aa444f91bf59986416a23bf4 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.54
+2026-12-14 17:30:04,343 INFO project.requests: request_id=500f26f9d6ca4d59a9a86a7a3954e4f9 method=POST path=/books/1/edit/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:30:04,344 INFO project.requests: request_id=bf64917d60da4304ad87a6c21281e25f method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.59
+2026-12-14 17:30:04,344 INFO project.requests: request_id=ef57d900c87647539c0520d8b773e7fc method=GET path=/books/1/delete/ status=302 user_id=- duration_ms=0.08
+2026-12-14 17:30:04,345 INFO project.requests: request_id=72fef5befd8d4aed89774d6430ac9dd3 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.55
+2026-12-14 17:30:04,345 INFO project.requests: request_id=8096b042774544978d43f5979141cd7b method=POST path=/books/1/delete/ status=302 user_id=- duration_ms=0.07
+2026-12-14 17:30:04,346 INFO project.requests: request_id=73d0021011fd4e47b0e87723d7c4cf7f method=GET path=/accounts/login/ status=200 user_id=- duration_ms=0.52
+2026-12-14 17:30:04,349 WARNING django.request: Forbidden (Permission denied): /books/create/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,349 WARNING project.requests: request_id=da45cb57bcff4a28b43733a9c6f79107 method=GET path=/books/create/ status=403 user_id=1 duration_ms=1.63
+2026-12-14 17:30:04,350 WARNING django.request: Forbidden (Permission denied): /books/create/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,351 WARNING project.requests: request_id=906c32d6ac63415d92847fad094ff1bb method=POST path=/books/create/ status=403 user_id=1 duration_ms=1.26
+2026-12-14 17:30:04,352 WARNING django.request: Forbidden (Permission denied): /books/1/edit/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,352 WARNING project.requests: request_id=8fd5a728aebb4067b4330c6a1370eadf method=GET path=/books/1/edit/ status=403 user_id=1 duration_ms=1.18
+2026-12-14 17:30:04,353 WARNING django.request: Forbidden (Permission denied): /books/1/edit/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,354 WARNING project.requests: request_id=9cf24d9b890f44f08e0301b835ef1aea method=POST path=/books/1/edit/ status=403 user_id=1 duration_ms=1.17
+2026-12-14 17:30:04,355 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,355 WARNING project.requests: request_id=a102894032ce441eb15b481df49c0c0d method=GET path=/books/1/delete/ status=403 user_id=1 duration_ms=1.15
+2026-12-14 17:30:04,356 WARNING django.request: Forbidden (Permission denied): /books/1/delete/
+Traceback (most recent call last):
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 74, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 109, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/0x6f4/PycharmProjects/DjangoProject2/.venv/lib/python3.15/site-packages/django/contrib/auth/mixins.py", line 49, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+2026-12-14 17:30:04,357 WARNING project.requests: request_id=82f2a244054b40498e882adf3ec87d0f method=POST path=/books/1/delete/ status=403 user_id=1 duration_ms=1.18
+2026-12-14 17:32:50,573 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:32:54,557 INFO project.requests: request_id=7279fe39b26b431eb03e7f9ecf8cf684 method=GET path=/ status=302 user_id=- duration_ms=4.59
+2026-12-14 17:32:54,602 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 17:32:54,715 INFO project.requests: request_id=f716d11026694dbaa0f8fa78cd3c17d3 method=GET path=/books/ status=200 user_id=- duration_ms=78.25
+2026-12-14 17:32:54,751 INFO django.server: "GET /books/ HTTP/1.1" 200 17749
+2026-12-14 17:32:54,928 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 200 1555
+2026-12-14 17:32:54,934 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 200 43
+2026-12-14 17:32:54,936 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 200 30587
+2026-12-14 17:32:54,937 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 200 14879
+2026-12-14 17:32:54,969 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 200 4700
+2026-12-14 17:33:04,497 INFO project.requests: request_id=78df59ed5ddd4a989d03b741f9a77ccc method=GET path=/accounts/login/ status=200 user_id=- duration_ms=12.96
+2026-12-14 17:33:04,512 INFO django.server: "GET /accounts/login/ HTTP/1.1" 200 15751
+2026-12-14 17:33:07,269 INFO project.requests: request_id=60d48091fb5e4d60b40e880ab4ca577c method=POST path=/accounts/login/ status=302 user_id=1 duration_ms=175.10
+2026-12-14 17:33:07,276 INFO django.server: "POST /accounts/login/ HTTP/1.1" 302 0
+2026-12-14 17:33:07,654 INFO project.requests: request_id=b005248868b04b1881f3543dee0f5b31 method=GET path=/books/ status=200 user_id=1 duration_ms=8.26
+2026-12-14 17:33:07,658 INFO django.server: "GET /books/ HTTP/1.1" 200 18192
+2026-12-14 17:33:13,315 INFO project.requests: request_id=64b6a4d696234cd5ab8f7032ed1697b7 method=GET path=/admin/ status=200 user_id=1 duration_ms=27.52
+2026-12-14 17:33:13,324 INFO django.server: "GET /admin/ HTTP/1.1" 200 23447
+2026-12-14 17:33:13,347 INFO django.server: "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+2026-12-14 17:33:13,347 INFO django.server: "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+2026-12-14 17:33:13,348 INFO django.server: "GET /static/admin/css/base.css HTTP/1.1" 304 0
+2026-12-14 17:33:13,357 INFO django.server: "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+2026-12-14 17:33:13,357 INFO django.server: "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+2026-12-14 17:33:13,367 INFO django.server: "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+2026-12-14 17:33:13,367 INFO django.server: "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+2026-12-14 17:33:13,407 INFO django.server: "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+2026-12-14 17:33:13,407 INFO django.server: "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+2026-12-14 17:33:18,703 INFO project.requests: request_id=0719ccc4ada74ba39d12a8a096ba2f02 method=POST path=/accounts/logout/ status=302 user_id=- duration_ms=8.11
+2026-12-14 17:33:18,713 INFO django.server: "POST /accounts/logout/ HTTP/1.1" 302 0
+2026-12-14 17:33:18,721 INFO project.requests: request_id=73e1dbca095440ce9e811bb4860ec056 method=GET path=/books/ status=200 user_id=- duration_ms=3.40
+2026-12-14 17:33:18,729 INFO django.server: "GET /books/ HTTP/1.1" 200 17746
+2026-12-14 17:33:19,408 INFO project.requests: request_id=ecc6d00412a541dfb9a7022272fd0a13 method=GET path=/accounts/register/ status=200 user_id=- duration_ms=16.80
+2026-12-14 17:33:19,417 INFO django.server: "GET /accounts/register/ HTTP/1.1" 200 17234
+2026-12-14 17:33:26,624 INFO project.requests: request_id=77752847328c483fb54c266f8780932b method=GET path=/accounts/login/ status=200 user_id=- duration_ms=6.08
+2026-12-14 17:33:26,634 INFO django.server: "GET /accounts/login/ HTTP/1.1" 200 15751
+2026-12-14 17:33:26,648 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:33:29,074 INFO project.requests: request_id=d141168ec34448f39f2d5530778da4fd method=GET path=/books/ status=200 user_id=- duration_ms=11.73
+2026-12-14 17:33:29,084 INFO django.server: "GET /books/ HTTP/1.1" 200 17748
+2026-12-14 17:39:31,649 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:39:34,341 WARNING project.requests: request_id=8da0a7b2b4334668bec9235f65430561 method=GET path=/ status=404 user_id=- duration_ms=6.82
+2026-12-14 17:39:34,364 WARNING django.request: Not Found: /
+2026-12-14 17:39:34,365 WARNING django.server: "GET / HTTP/1.1" 404 18109
+2026-12-14 17:39:35,046 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 17:39:35,052 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 17:39:35,054 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 17:39:35,078 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 17:39:41,695 WARNING project.requests: request_id=1324157e1a5f4aebbf746e1b64cd1202 method=GET path=/ status=404 user_id=- duration_ms=5.57
+2026-12-14 17:39:41,709 WARNING django.request: Not Found: /
+2026-12-14 17:39:41,710 WARNING django.server: "GET / HTTP/1.1" 404 18109
+2026-12-14 17:39:42,358 INFO project.requests: request_id=463126e3ea3544d7bcd818d7f23dc834 method=GET path=/admin/ status=302 user_id=- duration_ms=5.92
+2026-12-14 17:39:42,374 INFO django.server: "GET /admin/ HTTP/1.1" 302 0
+2026-12-14 17:39:42,401 INFO project.requests: request_id=1e34e3c9f1f54f69aa0ad828473ea294 method=GET path=/admin/login/ status=200 user_id=- duration_ms=19.12
+2026-12-14 17:39:42,408 INFO django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 18528
+2026-12-14 17:39:42,445 INFO django.server: "GET /static/admin/css/login.css HTTP/1.1" 304 0
+2026-12-14 17:39:46,131 INFO project.requests: request_id=6df3fcbfe452483f816e373207d7f62d method=GET path=/admin/ status=302 user_id=- duration_ms=0.82
+2026-12-14 17:39:46,150 INFO django.server: "GET /admin/ HTTP/1.1" 302 0
+2026-12-14 17:39:46,158 INFO project.requests: request_id=308ae87ff68444b986af3a9aa1f61447 method=GET path=/admin/login/ status=200 user_id=- duration_ms=3.32
+2026-12-14 17:39:46,166 INFO django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 18526
+2026-12-14 17:39:48,351 INFO project.requests: request_id=e2c8b48d15784c6081d3bb94de680faa method=POST path=/admin/login/ status=302 user_id=1 duration_ms=170.44
+2026-12-14 17:39:48,356 INFO django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+2026-12-14 17:39:48,372 INFO project.requests: request_id=c60a8ff8f23d443ab2b457be545a926d method=GET path=/admin/ status=200 user_id=1 duration_ms=9.20
+2026-12-14 17:39:48,378 INFO django.server: "GET /admin/ HTTP/1.1" 200 23447
+2026-12-14 17:39:56,396 WARNING project.requests: request_id=abb3874d02564f97b43f230249eb0875 method=GET path=/ status=404 user_id=1 duration_ms=7.19
+2026-12-14 17:39:56,408 WARNING django.request: Not Found: /
+2026-12-14 17:39:56,408 WARNING django.server: "GET / HTTP/1.1" 404 18107
+2026-12-14 17:40:11,877 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:40:13,471 WARNING project.requests: request_id=78576efa975e49d9952c5bfae31b1285 method=GET path=/ status=404 user_id=1 duration_ms=6.03
+2026-12-14 17:40:13,490 WARNING django.request: Not Found: /
+2026-12-14 17:40:13,491 WARNING django.server: "GET / HTTP/1.1" 404 18107
+2026-12-14 17:40:46,291 INFO project.requests: request_id=a50ec9091d5d4a4086f31f5f9fd78d37 method=GET path=/books/ status=200 user_id=- duration_ms=32.05
+2026-12-14 17:40:46,303 INFO project.requests: request_id=46eabb0272e045fa9bec944f0b312383 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=3.75
+2026-12-14 17:40:46,312 INFO project.requests: request_id=00f94731b80845659054201523e79823 method=GET path=/accounts/register/ status=200 user_id=- duration_ms=5.25
+2026-12-14 17:40:46,317 INFO project.requests: request_id=114cfb4a58084f7286e860f019e31be6 method=GET path=/books/create/ status=302 user_id=- duration_ms=0.11
+2026-12-14 17:40:46,322 INFO project.requests: request_id=1fa8b2a3a8c9452cba25b9e13c9a3fb8 method=GET path=/books/1/ status=200 user_id=- duration_ms=1.55
+2026-12-14 17:40:46,327 INFO project.requests: request_id=c4d8624df86a4bef9e17dd96ff5866bf method=GET path=/books/ status=200 user_id=- duration_ms=1.17
+2026-12-14 17:41:34,911 INFO project.requests: request_id=8a57c556c3f34586b21e00c82191278c method=GET path=/ status=302 user_id=- duration_ms=1.81
+2026-12-14 17:41:34,952 INFO project.requests: request_id=0a820756819f4a8d9125a3697acb3b50 method=GET path=/books/ status=200 user_id=- duration_ms=27.43
+2026-12-14 17:41:54,838 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:41:58,007 INFO project.requests: request_id=657ade5bec3b4c8e93f00372720fd4df method=GET path=/ status=302 user_id=1 duration_ms=2.01
+2026-12-14 17:41:58,023 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 17:41:58,083 INFO project.requests: request_id=348db6d41bac47409d319cc0e7f34e7b method=GET path=/books/ status=200 user_id=1 duration_ms=33.79
+2026-12-14 17:41:58,089 INFO django.server: "GET /books/ HTTP/1.1" 200 18192
+2026-12-14 17:41:58,472 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 200 113
+2026-12-14 17:41:58,476 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 17:41:58,476 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 17:41:58,476 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 17:41:58,485 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 17:43:56,209 INFO project.requests: request_id=84d86afe10d74a25bc3f806e6dc65d62 method=GET path=/books/ status=200 user_id=- duration_ms=25.14
+2026-12-14 17:43:56,218 INFO django.server: "GET /books/ HTTP/1.1" 200 17748
+2026-12-14 17:43:56,231 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 200 6060
+2026-12-14 17:43:56,231 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 200 14879
+2026-12-14 17:43:56,231 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 200 30587
+2026-12-14 17:43:56,257 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 200 43
+2026-12-14 17:43:56,309 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 200 4700
+2026-12-14 17:43:56,327 WARNING project.requests: request_id=d49bc0a274314435a34faed66f8a8c8b method=GET path=/favicon.ico status=404 user_id=- duration_ms=2.91
+2026-12-14 17:43:56,333 WARNING django.request: Not Found: /favicon.ico
+2026-12-14 17:43:56,333 WARNING django.server: "GET /favicon.ico HTTP/1.1" 404 18325
+2026-12-14 17:44:03,076 INFO project.requests: request_id=651d6f95c9f144018ed6324c7fbed8b4 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=15.52
+2026-12-14 17:44:03,084 INFO django.server: "GET /accounts/login/ HTTP/1.1" 200 15790
+2026-12-14 17:44:03,107 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:44:15,886 INFO project.requests: request_id=3bd048278a0b4d42be91867e3870a05b method=GET path=/ status=302 user_id=- duration_ms=3.16
+2026-12-14 17:44:15,899 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 17:44:15,928 INFO project.requests: request_id=e8666200b68e4e8b873159d665cca54f method=GET path=/books/ status=200 user_id=- duration_ms=15.41
+2026-12-14 17:44:15,936 INFO django.server: "GET /books/ HTTP/1.1" 200 17748
+2026-12-14 17:44:16,014 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:45:24,083 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:45:40,317 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:45:58,765 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:46:00,986 INFO project.requests: request_id=61d5ce2c0bad4e96ad247ba8bc539038 method=GET path=/ status=302 user_id=1 duration_ms=1.41
+2026-12-14 17:46:01,007 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 17:46:01,057 INFO project.requests: request_id=a0665cad867c4db3bd945d1e869a13f6 method=GET path=/books/ status=200 user_id=1 duration_ms=37.65
+2026-12-14 17:46:01,070 INFO django.server: "GET /books/ HTTP/1.1" 200 18192
+2026-12-14 17:46:01,426 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 200 6060
+2026-12-14 17:46:01,431 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 17:46:01,431 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 17:46:01,432 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 17:46:01,441 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 17:46:06,386 INFO project.requests: request_id=fc5e8f18b26f4469a7f87765dbe0d0d6 method=POST path=/accounts/logout/ status=302 user_id=- duration_ms=11.36
+2026-12-14 17:46:06,395 INFO django.server: "POST /accounts/logout/ HTTP/1.1" 302 0
+2026-12-14 17:46:06,403 INFO project.requests: request_id=dee094d447a04c86aa919292728f2414 method=GET path=/books/ status=200 user_id=- duration_ms=3.79
+2026-12-14 17:46:06,409 INFO django.server: "GET /books/ HTTP/1.1" 200 17746
+2026-12-14 17:46:07,631 INFO project.requests: request_id=89ec2e41a28e489184cc3cf8a6239ca6 method=GET path=/accounts/register/ status=200 user_id=- duration_ms=20.33
+2026-12-14 17:46:07,638 INFO django.server: "GET /accounts/register/ HTTP/1.1" 200 17273
+2026-12-14 17:46:36,635 INFO django.server: - Broken pipe from ('127.0.0.1', 58137)
+2026-12-14 17:48:17,472 INFO django.utils.autoreload: /Users/0x6f4/PycharmProjects/DjangoProject2/djangoproject2/settings.py changed, reloading.
+2026-12-14 17:48:17,888 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:48:22,426 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 17:48:25,863 INFO project.requests: request_id=f3ecad2f328b4be6be743623395420d3 method=GET path=/ status=302 user_id=- duration_ms=6.51
+2026-12-14 17:48:25,987 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 17:48:26,095 INFO project.requests: request_id=91c2b22449d247f39ecc9e010f918252 method=GET path=/books/ status=200 user_id=- duration_ms=96.66
+2026-12-14 17:48:26,113 INFO django.server: "GET /books/ HTTP/1.1" 200 18758
+2026-12-14 17:48:26,658 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:48:26,660 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 17:48:26,661 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 17:48:26,661 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 17:48:26,668 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 17:48:34,949 INFO project.requests: request_id=86f4439c3ef848ffa97687525a910aa3 method=GET path=/accounts/register/ status=200 user_id=- duration_ms=19.80
+2026-12-14 17:48:34,958 INFO django.server: "GET /accounts/register/ HTTP/1.1" 200 18657
+2026-12-14 17:49:20,348 INFO accounts.views: User registered user_id=2
+2026-12-14 17:49:20,348 INFO project.requests: request_id=c751b6af3c0a403bb9c48ce04450b716 method=POST path=/accounts/register/ status=302 user_id=2 duration_ms=166.73
+2026-12-14 17:49:20,355 INFO django.server: "POST /accounts/register/ HTTP/1.1" 302 0
+2026-12-14 17:49:20,515 INFO project.requests: request_id=35ebf56a79544e769628865ae99a533d method=GET path=/books/ status=200 user_id=2 duration_ms=8.54
+2026-12-14 17:49:20,520 INFO django.server: "GET /books/ HTTP/1.1" 200 19155
+2026-12-14 17:49:20,527 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:51:01,397 INFO project.requests: request_id=82eb7195daa5444294ffbc1124def44c method=POST path=/accounts/logout/ status=302 user_id=- duration_ms=14.87
+2026-12-14 17:51:01,410 INFO django.server: "POST /accounts/logout/ HTTP/1.1" 302 0
+2026-12-14 17:51:01,445 INFO project.requests: request_id=c4808b2db8014b55adcbf8cdc5b43021 method=GET path=/books/ status=200 user_id=- duration_ms=11.44
+2026-12-14 17:51:01,451 INFO django.server: "GET /books/ HTTP/1.1" 200 18756
+2026-12-14 17:51:01,515 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 17:51:01,518 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 17:51:01,520 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 17:51:01,521 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 17:51:01,544 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 17:51:56,801 INFO django.utils.autoreload: /Users/0x6f4/PycharmProjects/DjangoProject2/djangoproject2/settings.py changed, reloading.
+2026-12-14 17:51:57,019 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 18:02:12,928 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-14 18:02:15,327 INFO project.requests: request_id=01d6f325d8c148e5a916af706094907f method=GET path=/ status=302 user_id=- duration_ms=2.62
+2026-12-14 18:02:15,344 INFO django.server: "GET / HTTP/1.1" 302 0
+2026-12-14 18:02:15,408 INFO project.requests: request_id=f515031a8e8844b6aa4f7eff4bbafed2 method=GET path=/books/ status=200 user_id=- duration_ms=52.37
+2026-12-14 18:02:15,420 INFO django.server: "GET /books/ HTTP/1.1" 200 18757
+2026-12-14 18:02:16,130 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
+2026-12-14 18:02:16,134 INFO django.server: "GET /static/debug_toolbar/css/print.css HTTP/1.1" 304 0
+2026-12-14 18:02:16,137 INFO django.server: "GET /static/debug_toolbar/css/toolbar.css HTTP/1.1" 304 0
+2026-12-14 18:02:16,138 INFO django.server: "GET /static/debug_toolbar/js/toolbar.js HTTP/1.1" 304 0
+2026-12-14 18:02:16,176 INFO django.server: "GET /static/debug_toolbar/js/utils.js HTTP/1.1" 304 0
+2026-12-14 18:02:18,123 INFO project.requests: request_id=3d083d99ad3d4a1ca37f66fb7c08253b method=GET path=/accounts/register/ status=200 user_id=- duration_ms=18.39
+2026-12-14 18:02:18,129 INFO django.server: "GET /accounts/register/ HTTP/1.1" 200 18657
+2026-12-14 18:02:19,111 INFO project.requests: request_id=0aa127c4d5584588a8aac5d270d2418f method=GET path=/accounts/login/ status=200 user_id=- duration_ms=4.97
+2026-12-14 18:02:19,123 INFO django.server: "GET /accounts/login/ HTTP/1.1" 200 16824
+2026-12-14 18:02:21,389 INFO project.requests: request_id=4adb8348c84f4532a26331b17c858f57 method=GET path=/accounts/register/ status=200 user_id=- duration_ms=10.82
+2026-12-14 18:02:21,398 INFO django.server: "GET /accounts/register/ HTTP/1.1" 200 18657
+2026-12-14 18:05:16,207 INFO project.requests: request_id=e4c875266d8d46a0bacfb695e71029e2 method=GET path=/accounts/login/ status=200 user_id=- duration_ms=4.80
+2026-12-14 18:05:16,222 INFO django.server: "GET /accounts/login/ HTTP/1.1" 200 16824
+2026-12-14 18:05:16,336 INFO django.server: "GET /static/app/css/style.css HTTP/1.1" 304 0
