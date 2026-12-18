@@ -6,3 +6,5 @@ __pycache__/
 *.sqlite3-journal
 django.log*
 .env
+sqlite_data.json
+staticfiles/
